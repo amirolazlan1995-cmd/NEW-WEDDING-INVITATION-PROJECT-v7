@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffdf8"/>
+      <stop offset=".55" stop-color="#fbf7ef"/>
+      <stop offset="1" stop-color="#d9c8ad"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="72" y="64" width="1056" height="502" rx="10" fill="none" stroke="#d8bd7f" stroke-width="3"/>
+  <text x="600" y="185" text-anchor="middle" font-family="Cormorant Garamond, Didot, serif" font-size="34" fill="#c7a961" letter-spacing="12">WALIMATUL URUS</text>
+  <text x="600" y="308" text-anchor="middle" font-family="Bodoni 72, Didot, serif" font-size="82" fill="#171411">Amirol &amp; Adlin</text>
+  <text x="600" y="390" text-anchor="middle" font-family="Manrope, Helvetica, sans-serif" font-size="25" fill="#4f473d">You are cordially invited</text>
+</svg>

@@ -1,0 +1,81 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model WeddingSetting {
+  id                 String   @id @default(cuid())
+  groomName          String
+  brideName          String
+  date               DateTime
+  dayLabel           String
+  akadTime           String
+  receptionTime      String
+  venueName          String
+  address            String
+  mapsUrl            String
+  dressCode          String
+  rsvpDeadline       DateTime
+  musicUrl           String?
+  duitNowQrUrl       String?
+  bankName           String?
+  bankAccountName    String?
+  bankAccountNumber  String?
+  registryUrl        String?
+  updatedAt          DateTime @updatedAt
+  createdAt          DateTime @default(now())
+}
+
+model Rsvp {
+  id           String   @id @default(cuid())
+  name         String
+  phone        String
+  guestCount   Int
+  message      String?
+  attendance   Attendance
+  guestSlug    String?
+  ipHash       String?
+  userAgent    String?
+  createdAt    DateTime @default(now())
+}
+
+model Guest {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  phone       String?
+  invitedPax  Int      @default(2)
+  note        String?
+  createdAt   DateTime @default(now())
+}
+
+model GalleryImage {
+  id          String   @id @default(cuid())
+  url         String
+  blurDataUrl String?
+  alt         String
+  width       Int
+  height      Int
+  order       Int      @default(0)
+  isFeatured  Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
+
+model ScheduleItem {
+  id        String   @id @default(cuid())
+  title     String
+  time      String
+  location  String?
+  note      String?
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+enum Attendance {
+  HADIR
+  TIDAK_HADIR
+}

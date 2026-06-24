@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#fffdf8"/>
+  <rect x="18" y="18" width="70" height="70" fill="none" stroke="#171411" stroke-width="10"/>
+  <rect x="168" y="18" width="70" height="70" fill="none" stroke="#171411" stroke-width="10"/>
+  <rect x="18" y="168" width="70" height="70" fill="none" stroke="#171411" stroke-width="10"/>
+  <path d="M108 24h18v18h-18zm36 0h18v36h-18zm-36 54h54v18h-54zm0 36h18v36h-18zm36 0h18v18h-18zm36 0h54v18h-54zm-36 36h18v18h-18zm36 0h18v36h-18zm36 0h18v18h-18zm-108 36h54v18h-54zm72 18h18v36h-18zm36-18h18v18h-18zm-90 36h18v18h-18z" fill="#171411"/>
+  <text x="128" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#c7a961">DUITNOW</text>
+</svg>
